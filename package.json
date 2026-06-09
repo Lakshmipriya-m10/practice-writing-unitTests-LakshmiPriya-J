@@ -2,14 +2,24 @@
   "name": "practice-writing-unittests-lakshmipriya-j",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "cart.js",
+  "directories": {
+    "test": "module"
+  },
   "scripts": {
     "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lakshmipriya-m10/practice-writing-unitTests-LakshmiPriya-J.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Lakshmipriya-m10/practice-writing-unitTests-LakshmiPriya-J/issues"
+  },
+  "homepage": "https://github.com/Lakshmipriya-m10/practice-writing-unitTests-LakshmiPriya-J#readme",
   "devDependencies": {
     "jest": "^30.4.2"
   }
